@@ -30,7 +30,7 @@ Use **W/S** to move, **A/D** to turn, and **Space** to jump. Falling returns you
 
 ## Gameplay video
 
-[Watch the gameplay video](screenshots/VGemVideo.mp4)
+[Watch the gameplay video](screenshots/GemVideo.mp4)
 
 **Student:** Jarda Adina-Ionela  
 **Group:** 30645
