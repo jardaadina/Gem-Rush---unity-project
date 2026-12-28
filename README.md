@@ -20,5 +20,17 @@ Use **W/S** to move, **A/D** to turn, and **Space** to jump. Falling returns you
 - Respawn after falling
 - Audio and fade transitions for game events
 
+## Screenshots
+
+![Start screen](screenshots/startGem.png)
+
+![Gameplay screenshot 1](screenshots/Gem1.png)
+
+![Gameplay screenshot 2](screenshots/Gem2.png)
+
+## Gameplay video
+
+[Watch the gameplay video](screenshots/VGemVideo.mp4)
+
 **Student:** Jarda Adina-Ionela  
 **Group:** 30645
